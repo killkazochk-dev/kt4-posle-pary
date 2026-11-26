@@ -1,13 +1,109 @@
+* { box-sizing: border-box; }
+
 body {
   margin: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
   background: #f7f4ed;
   color: #20241b;
-  font-family: Arial, sans-serif;
+  font: 16px/1.55 Arial, sans-serif;
 }
 
-header,
-main {
-  max-width: 1000px;
-  margin: 0 auto;
-  padding: 24px;
+.container { width: 90%; max-width: 1100px; margin: 0 auto; }
+main { flex: 1; }
+a { color: inherit; }
+a:focus-visible, input:focus-visible { outline: 3px solid #345939; outline-offset: 4px; }
+.site-header { border-bottom: 1px solid #d9d6c9; }
+.header-row, nav { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
+.header-row { justify-content: space-between; padding: 20px 0; }
+.brand { font: bold 27px Georgia, serif; text-decoration: none; }
+.brand span { color: #506a3b; }
+nav a { color: #424939; padding: 4px 0; border-bottom: 2px solid transparent; text-decoration: none; }
+nav a:hover, nav a[aria-current="page"] { border-bottom-color: #506a3b; }
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  align-items: center;
+  gap: 50px;
+  padding: 58px 0;
+}
+h1, h2, h3 { margin: 0; line-height: 1.12; }
+h1, h2 { font-family: Georgia, serif; font-weight: normal; }
+h1 { font-size: 62px; }
+h2 { font-size: 34px; }
+h3 { font-size: 20px; }
+.eyebrow { color: #445635; font-size: 14px; font-weight: bold; }
+.intro { color: #444b3b; font-size: 19px; max-width: 520px; }
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding: 11px 17px;
+  background: #dce8a9;
+  border: 1px solid #9ba96d;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+}
+.button:hover { background: #cbdc84; }
+
+/* Коллаж на обложке собран из четырёх фигур. */
+.cover { position: relative; min-height: 330px; overflow: hidden; border-radius: 18px; background: #d6dfbe; }
+.cover span { position: absolute; display: block; }
+.paper {
+  left: 12%; top: 11%; width: 50%; height: 78%;
+  transform: rotate(-14deg);
+  background: repeating-linear-gradient(#fff9e8 0 15px, #e2d9bf 16px 17px);
+  box-shadow: 4px 7px #a8b68c;
+}
+.disc { left: 25%; top: 29%; width: 32%; height: 43%; border-radius: 50%; background: #eea272; }
+.cover-photo {
+  left: 47%; top: 21%; width: 41%; height: 63%;
+  transform: rotate(12deg);
+  border: 10px solid #fbf8eb;
+  border-bottom-width: 24px;
+  background: linear-gradient(145deg, #a7ba83 0 42%, #6d894c 43% 65%, #394f33 66%);
+  box-shadow: 4px 8px #87926d;
+}
+.tape { left: 56%; top: 16%; width: 28%; height: 10%; transform: rotate(-7deg); background: #ecc269; }
+
+.section { padding: 16px 0 52px; }
+.section h2 { margin-bottom: 20px; }
+.idea-grid, .check-grid { display: grid; gap: 18px; }
+.idea-grid { grid-template-columns: repeat(3, 1fr); }
+.card { padding: 18px; border: 1px solid #dad8c9; border-radius: 12px; background: #fcfaf4; }
+.idea-grid h3 { margin-top: 14px; }
+.idea-grid a { text-decoration-color: #73845c; text-underline-offset: 4px; }
+.idea-grid p { margin-bottom: 0; color: #444b3b; }
+.art { min-height: 112px; border-radius: 7px; }
+.collage { background: linear-gradient(130deg, #ccdb99 0 38%, #edab84 39% 61%, #f2d59e 62%); }
+.photo {
+  background: linear-gradient(155deg, #a8ba8e 0 34%, #6d8a58 35% 62%, #374f34 63%);
+}
+.zine { background: repeating-linear-gradient(112deg, #d7c7e7 0 29px, #ac96c1 30px 34px); }
+.inner { padding: 45px 0 60px; }
+.activity { display: grid; grid-template-columns: 1fr 2.3fr; gap: 22px; margin: 20px 0; scroll-margin-top: 16px; }
+.activity p { margin-bottom: 8px; }
+.activity ol { margin: 0; padding-left: 21px; }
+.activity li + li { margin-top: 4px; }
+.check-grid { grid-template-columns: repeat(2, 1fr); margin: 24px 0; }
+.checks h2 { margin-bottom: 12px; }
+.checks label { display: flex; align-items: flex-start; gap: 9px; padding: 10px 0; cursor: pointer; }
+.checks input { margin-top: 5px; accent-color: #556a3c; }
+.site-footer { border-top: 1px solid #d9d6c9; color: #444b3b; font-size: 14px; padding: 19px 0; }
+
+@media screen and (max-width: 740px) {
+  h1 { font-size: 44px; }
+  h2 { font-size: 28px; }
+  .hero { grid-template-columns: 1fr; gap: 24px; padding: 30px 0; }
+  .cover { min-height: 240px; }
+  .idea-grid, .check-grid, .activity { grid-template-columns: 1fr; }
+}
+
+@media screen and (max-width: 370px) {
+  .header-row, nav { gap: 13px; }
+  h1 { font-size: 37px; }
+  .intro { font-size: 17px; }
 }
