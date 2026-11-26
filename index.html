@@ -3,16 +3,54 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>После пары</title>
+  <title>После пары — творческие занятия</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <p>После пары</p>
-  </header>
-  <main>
-    <h1>Творческие занятия после учёбы</h1>
-    <p>Идеи для коротких творческих пауз.</p>
-  </main>
+<header class="site-header">
+  <div class="container header-row">
+    <a class="brand" href="index.html">После пары<span>.</span></a>
+    <nav aria-label="Основное меню">
+      <a href="index.html" aria-current="page">Главная</a>
+      <a href="ideas.html">Идеи</a>
+      <a href="checklist.html">Чек-лист</a>
+    </nav>
+  </div>
+</header>
+<main class="container">
+  <section class="hero">
+    <div>
+      <p class="eyebrow">Коллаж · фото · мини-зин</p>
+      <h1>Один вечер для творчества</h1>
+      <p class="intro">Собери коллаж из обрезков, устрой прогулку с камерой или сложи маленький журнал из одного листа.</p>
+      <a class="button" href="ideas.html">Выбрать занятие <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="cover" aria-hidden="true">
+      <span class="paper"></span><span class="disc"></span>
+      <span class="cover-photo"></span><span class="tape"></span>
+    </div>
+  </section>
+  <section class="section">
+    <h2>С чего начать</h2>
+    <div class="idea-grid">
+      <article class="card">
+        <div class="art collage" aria-hidden="true"></div>
+        <h3><a href="ideas.html#collage">Бумажный коллаж</a></h3>
+        <p>Собери один лист из вырезок, надписей и цветных пятен.</p>
+      </article>
+      <article class="card">
+        <div class="art photo" aria-hidden="true"></div>
+        <h3><a href="ideas.html#photo">Фотоохота</a></h3>
+        <p>Выбери цвет и найди его в деталях по пути домой.</p>
+      </article>
+      <article class="card">
+        <div class="art zine" aria-hidden="true"></div>
+        <h3><a href="ideas.html#zine">Мини-зин</a></h3>
+        <p>Придумай маленький журнал и сделай первый выпуск.</p>
+      </article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer"><div class="container">После пары · Учебный сайт</div></footer>
 </body>
 </html>
